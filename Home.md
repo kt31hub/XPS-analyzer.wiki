@@ -1,0 +1,16 @@
+# Installation
+
+## Purpose
+This tool is designed to analyze X-ray Photoelectron Spectroscopy (XPS) data acquired using **ULVAC-PHI's Phi series** instruments. It streamlines the workflow from raw data import to peak fitting.
+
+## Requirements
+To run XPS-analyzer, you need **Python 3.8+** installed on your system.
+The following Python libraries are required:
+
+* **numpy**
+* **pandas**
+* **scipy**
+* **matplotlib**
+* **lmfit** (Required for peak fitting optimization)
+* **openpyxl** (Required for exporting results to Excel)
+
