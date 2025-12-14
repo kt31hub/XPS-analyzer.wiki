@@ -11,6 +11,5 @@ The following Python libraries are required:
 * **pandas**
 * **scipy**
 * **matplotlib**
-* **lmfit** (Required for peak fitting optimization)
 * **openpyxl** (Required for exporting results to Excel)
 
